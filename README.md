@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Aryman Sah, an Associate Developer with experience in SAP BTP, ABAP Cloud, RAP, API development<br>Agentic AI solutions.<br> I specialize in backend development using C++, JavaScript, Node.js, RESTful APIs, and FastAPI, building scalable and high-performance applications.
+Hi, I'm Aryman Sah, a Software Developer focused on building scalable backend systems, distributed applications, and AI-powered solutions. I have experience designing RESTful APIs, microservices, MCP-enabled AI workflows, and cloud-native architectures using C++, JavaScript, Node.js, Express.js, FastAPI, SQL, and AWS (EC2, EKS, S3, RDS). I enjoy solving complex engineering problems, automating workflows, and developing high-performance, production-ready systems.
 
 
 ## 🌐 Socials:
